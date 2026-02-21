@@ -1,0 +1,7 @@
+node_modules
+tests
+*.test.js
+*.spec.js
+.env
+coverage
+jest.config.js
