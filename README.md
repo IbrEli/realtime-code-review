@@ -1,6 +1,6 @@
 # ⚡ Real-Time Collaborative Code Review Platform
 
-[![CI](https://github.com/your-username/collab-review/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/collab-review/actions/workflows/ci.yml)
+[![CI](https://github.com/IbrEli/realtime-code-review/actions/workflows/ci.yml/badge.svg)](https://github.com/IbrEli/realtime-code-review/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/badge/coverage-93%25-brightgreen)](./backend/coverage)
 [![Node](https://img.shields.io/badge/node-20.x-green)](https://nodejs.org)
 [![React](https://img.shields.io/badge/react-18-blue)](https://reactjs.org)
@@ -127,8 +127,8 @@ comments         (id, room_id, user_id, line_number, content,
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/collab-review.git
-cd collab-review
+git clone https://github.com/IbrEli/realtime-code-review.git
+cd realtime-code-review
 
 # 2. Copy and fill environment variables
 cp .env.example .env
